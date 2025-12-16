@@ -1,0 +1,5 @@
+{
+  "name": "七人剧场 (7-Person Theater)",
+  "description": "A specialized script generator for plays and skits featuring exactly 7 characters. Powered by Gemini, it creates unique, creative, and ready-to-perform scripts tailored to your chosen genre and theme.",
+  "requestFramePermissions": []
+}
